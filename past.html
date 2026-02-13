@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R&D 통합유지보수 관리 - 과거 목록</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="header-title">R&D 통합유지보수 관리 - 과거 목록</h1>
+    <nav class="nav-tabs">
+      <a href="index.html" class="tab">최신 목록</a>
+      <a href="unconfirmed.html" class="tab">미입력 목록</a>
+      <a href="past.html" class="tab active">과거 목록</a>
+    </nav>
+    <span class="header-brand">HYUNDAI TRANSYS</span>
+  </header>
+
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title">과거 업로드 목록</div>
+      <ul class="dataset-list dataset-list-editable" id="datasetList"></ul>
+    </aside>
+
+    <main class="main">
+      <section class="empty-state hidden" id="pastEmptyState">
+        <p class="empty-state-text">과거에 업로드한 파일이 없습니다.<br>최신 목록에서 새 엑셀을 업로드하면 이전 파일이 여기로 이동합니다.</p>
+        <a href="index.html" class="btn">최신 목록으로 이동</a>
+      </section>
+
+      <section class="table-section hidden" id="tableSection">
+        <div class="toolbar">
+          <span class="record-count" id="recordCount"></span>
+          <button type="button" class="btn btn-export" id="exportBtn">엑셀 내보내기</button>
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table" id="dataTable">
+            <thead id="tableHead"></thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+  <script src="common.js"></script>
+  <script src="app-past.js"></script>
+</body>
+</html>

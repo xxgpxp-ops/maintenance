@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R&D 통합유지보수 관리 - 미입력 목록</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="header-title">R&D 통합유지보수 관리 - 미입력 목록</h1>
+    <nav class="nav-tabs">
+      <a href="index.html" class="tab">최신 목록</a>
+      <a href="unconfirmed.html" class="tab active">미입력 목록</a>
+      <a href="past.html" class="tab">과거 목록</a>
+    </nav>
+    <span class="header-brand">HYUNDAI TRANSYS</span>
+  </header>
+
+  <main class="main main-full">
+    <section class="upload-section" id="uploadSection">
+      <p class="unconfirmed-info">담당자 확인(사용/미사용/수정필요) 값이 <strong>비어 있는</strong> 행만 표시됩니다. 최신 목록에서 엑셀을 업로드한 후 사용하세요.</p>
+      <p class="unconfirmed-hint"><a href="index.html">최신 목록으로 이동</a></p>
+    </section>
+
+    <section class="table-section hidden" id="tableSection">
+      <div class="toolbar">
+        <span class="record-count" id="recordCount"></span>
+        <button type="button" class="btn btn-export" id="exportBtn">엑셀 내보내기</button>
+      </div>
+      <div class="table-wrapper">
+        <table class="data-table" id="dataTable">
+          <thead id="tableHead"></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
+  <script src="common.js"></script>
+  <script src="app-unconfirmed.js"></script>
+</body>
+</html>
